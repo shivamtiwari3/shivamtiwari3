@@ -30,7 +30,7 @@ I take AI products from demo to production and own what happens after: model cho
 | 🎧 **Goodsy** | Agentic CX that processes refunds, order changes and subscriptions, with HITL escalation | **65%** of 24K monthly tickets resolved without a human, **₹3Cr+/yr** saved |
 | ⚖️ **Model migration** | GPT-4o → Llama 3.2 11B, gated on RAGAS faithfulness and relevancy evals | **30%** lower inference cost at **85%+** quality parity |
 | 👓 **Lenskart / John Jacobs** | GPT-4 face-shape eyewear recommendations, 500+ case eval suite before launch | Conversion **3% → 7.5%** |
-| 🛒 **Ergode** (consulting) | AI agents for a large e-commerce seller, including a marketplace listing optimizer, plus AI training for their team | Delivered as an independent consultant, Apr–Jul 2025 |
+| 🛒 **Ergode** (consulting) | AI agents for a large e-commerce seller, including a marketplace listing optimizer, plus AI training for their team | Independent consulting engagement, Apr–Jul 2025 |
 | 🎓 **Apli.ai** | NLP job matching as a ranking problem, 1,200+ institutions, 6.5L+ candidates | Sold to 1,200+ institutions, **acquired** by Edulab |
 
 ## Open Source Contributions
@@ -75,12 +75,12 @@ Merged upstream:
 
 ## How I Work
 
-- **Measure the baseline before building.** Lenskart started at 3% conversion, so the launch had a number to beat.
-- **Model choice is a P&L decision.** Run evals before every swap, or you're guessing.
-- **Design the escalation path before launch,** not after the first angry customer.
-- **Prototype in days with agents,** then decide if it deserves a roadmap.
-- **Train the people who work alongside the AI.** At The Good Bug, the nutritionists who feared Bugzy [became its eval team](https://www.shivamtiwari.si/posts/nutritionists-should-own-evals/), and the 30-person support team learned Goodsy's handoffs.
-- **Write the spec in public** when the thinking is the product.
+- **Start with the outcome and the baseline.** Agree the number with whoever owns it before building. Lenskart started at 3% conversion; the launch took it to 7.5%.
+- **Make phase one small enough to prove.** Prototype in days with agents, then decide what earns a roadmap and a budget.
+- **Gate the launch on evals.** A 500+ case suite before Lenskart went live. Model choice is a P&L decision: run evals before every swap, or you're guessing.
+- **Design the escalation path before launch,** not after the first angry customer. Goodsy resolves 65% of tickets on its own and hands the rest to people.
+- **Train the people who work alongside the AI.** The nutritionists who feared Bugzy [became its eval team](https://www.shivamtiwari.si/posts/nutritionists-should-own-evals/), and the 30-person support team learned Goodsy's handoffs.
+- **Turn every deployment into a pattern.** Reuse what worked next time, and write the spec in public when the thinking is the product.
 
 ## Teaching & AI Enablement
 
