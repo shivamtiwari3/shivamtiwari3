@@ -1,64 +1,35 @@
-# Shivam Tiwari · I deploy AI where the work actually happens
+# Shivam Tiwari · I deploy AI where the work happens
 
-📍 Abu Dhabi · Head of Product & AI at The Good Bug · Founder of Apli.ai (acquired) · Lead Instructor, Google for Startups
+📍 Abu Dhabi · Head of Product & AI, The Good Bug · Founder, Apli.ai (acquired) · [Résumé →](https://www.shivamtiwari.si/experience/)
 
-The demo is easy now. The production version is a different sport, and the gap between the two is where most AI projects quietly die. It's almost never the model that kills them. This page is what a résumé can't hold: what broke, what fixed it, and the tools I reuse every time. ([The résumé is here.](https://www.shivamtiwari.si/experience/))
+**200K+** users · **65%** of tickets with no human · **3% → 7.5%** conversion · **30%** lower model cost
 
-**200K+** users on an AI health coach · **65%** of 24K monthly tickets resolved without a human · **3% → 7.5%** conversion · **30%** lower inference cost at 85%+ quality · **1** startup acquired
+## ▶ Try it
 
----
+| | |
+|---|---|
+| 🏥 [**Sanad**](https://shivamtiwari3.github.io/Sanad/) | Dubai hospital capacity gaps, district by district |
+| 📡 [**community-pulse**](https://shivamtiwari3.github.io/community-pulse/) | What 33 UAE districts are missing |
+| 🔑 [**keyway**](https://shivamtiwari3.github.io/keyway/) | Any model in Claude Desktop, OpenAI or Anthropic |
+| 🎙️ [**stopbias**](https://github.com/shivamtiwari3/stopbias) | Voice-agent latency study, runs in 46 s |
 
-## ▶ Try it in 60 seconds
+## 🩺 What broke, and what I learned
 
-| | What you'll see | |
-|---|---|---|
-| 🏥 **Sanad** | A concept response to Dubai's 2026–2040 clinical capacity plan: bed and specialist gaps by district, demand forecasts, and a planning brief per district | [Open live](https://shivamtiwari3.github.io/Sanad/) |
-| 📡 **community-pulse** | Which of 33 UAE districts are short on schools, clinics, transit and parks, from 31K real OpenStreetMap amenities | [Open live](https://shivamtiwari3.github.io/community-pulse/) |
-| 🔑 **keyway** | Point Claude Desktop at any OpenAI- or Anthropic-compatible model. A ~300-line gateway that translates between the two APIs | [Download](https://shivamtiwari3.github.io/keyway/) |
-| 🎙️ **stopbias** | Run the whole voice-latency study yourself: 16 phone-line conditions, ~46 seconds, no API keys | [Run it](https://github.com/shivamtiwari3/stopbias) |
+| What broke | Lesson |
+|---|---|
+| Nutritionists feared Bugzy would replace them | Make them the eval team. [Story →](https://www.shivamtiwari.si/posts/nutritionists-should-own-evals/) |
+| WhatsApp has no memory: "is it better now?" | Design for the real channel, not the demo |
+| GPT-4o → Llama: 30% cheaper, 85%+ quality | Evals first, then swaps are business calls |
+| Goodsy: 65% automated, 35% to humans | Own the agent–human line, and keep moving it |
+| Noisy phone lines hide 50 ms of voice latency | Measure where the customer runs |
 
-## 🩺 Field notes: what actually breaks
+## 🧰 [Deployment playbook](DEPLOYMENT_PLAYBOOK.md)
 
-**"So you are replacing us."**
-We were shipping Bugzy, a WhatsApp gut-health coach, and the eight in-house nutritionists who had answered those chats by hand for over a year screenshotted every wrong answer to the founders. Some were fair: the agent told a user with acidity to eat citrus. We made them the eval team, with their rubric and their call. They stopped flagging single answers and started flagging patterns ("it keeps getting fermented foods wrong for PCOS users"). By month three they were requesting features. Bugzy reached 200K+ users.
-→ *The team most threatened by the AI is your best eval author. Give them ownership of quality.* [Full story](https://www.shivamtiwari.si/posts/nutritionists-should-own-evals/)
+Value case · Eval gate · Escalation design · Adoption plan: four one-page templates, each with a real example.
 
-**"Is it better now?"**
-WhatsApp has no sessions. A user asks about bloating on Monday and says "is it better now" on Thursday, and the agent has to know what *it* means. Stuffing in the last N messages works until users have chatted daily for weeks. Then context bloats, costs spike, and the model confuses its own instructions with the user's history.
-→ *Design memory for the channel the customer actually uses, not the one in the demo.*
+## 🔧 Open source
 
-**Swapping GPT-4o for Llama was a P&L call, not an infra call.**
-At The Good Bug we moved a production workload from GPT-4o to Llama 3.2 11B for 30% lower cost at 85%+ quality parity. That was only safe because faithfulness and relevancy evals had been running on every change for months.
-→ *Build the eval harness before you need it. Then changing a model is a business decision, not a gamble.*
-
-**The line between agent and human moves every month.**
-Goodsy resolves 65% of 24K monthly support tickets on its own: refunds, order changes, subscriptions. The other 35% go to a 30-person support team, who we trained on the handoff. Where that line sits is the hardest conversation in any deployment, and it changes as models improve.
-→ *Design the escalation path before launch, and give someone the job of moving it.*
-
-**A noisy phone line makes a voice agent look 50 ms faster than it is.**
-Voice benchmarks measure on clean 16 kHz files. Real agents run over phone networks. In [stopbias](https://github.com/shivamtiwari3/stopbias) I measured the gap with known ground truth: the codec costs nothing, but the PSTN passband, Opus, bursty packet loss and line noise cost 10–96 ms, and can flip the sign.
-→ *Measure where the customer runs, not where the benchmark runs.*
-
-More in [The gap between an agent demo and production](https://www.shivamtiwari.si/posts/agent-demo-to-production/).
-
-## 🧰 The deployment kit
-
-Every deployment above reused the same few artifacts, so I wrote them down: **[DEPLOYMENT_PLAYBOOK.md](DEPLOYMENT_PLAYBOOK.md)**
-
-1. **Value case** - the outcome, today's baseline, what phase one must prove, and when to expand
-2. **Eval gate** - what has to pass before launch, and who writes the rubric
-3. **Escalation design** - where the agent stops, how the handoff works, who owns the line
-4. **Adoption plan** - how the people who work alongside the AI get trained and get ownership
-
-Copy them, use them with your team, and tell me what's missing.
-
-## 🌍 Built for the Gulf
-
-I live in Abu Dhabi and build for problems here. [Sanad](https://github.com/shivamtiwari3/Sanad) responds to the Dubai Clinical Services Capacity Plan 2026–2040 RFP. [Xpand](https://github.com/shivamtiwari3/Expand) and its first prototype [community-pulse](https://github.com/shivamtiwari3/community-pulse) were built for the Abu Dhabi AI PropTech Challenge, turning service gaps across the 7 emirates into briefs that investors and planners can act on.
-
-## 🔧 I fix the plumbing AI runs on
-
-Merged PRs in 12 open-source projects with 500K+ stars between them, including **[Google's Magika](https://github.com/google/magika/pull/1539)**, **[Ollama](https://github.com/ollama/ollama/pull/14825)** (the Anthropic API) and the **[Vercel AI SDK](https://github.com/vercel/ai/pull/15212)** (sending PDFs to the OpenAI Responses API).
+Merged in 12 projects (500K+★): [Google Magika](https://github.com/google/magika/pull/1539), [Ollama](https://github.com/ollama/ollama/pull/14825), [Vercel AI SDK](https://github.com/vercel/ai/pull/15212) and more.
 
 <details>
 <summary>All contributions</summary>
@@ -85,10 +56,6 @@ Merged PRs in 12 open-source projects with 500K+ stars between them, including *
 
 </details>
 
-## 🎓 Teaching
-
-I've taught AI basics, product and prototyping as Lead Instructor for Google for Startups, as visiting faculty at IIT Bombay, MESA and Masters' Union, and across 20+ events. I've also trained the teams who work with the systems I ship, from support agents to nutritionists to a client's e-commerce team.
-
 ---
 
-🌐 [shivamtiwari.si](https://shivamtiwari.si) · 💼 [LinkedIn](https://www.linkedin.com/in/shivamtiwariin) · ✍️ Writing on agentic AI and evals for 24K+ founders and PMs
+🎓 Google for Startups instructor · IIT Bombay visiting faculty · 🌐 [shivamtiwari.si](https://shivamtiwari.si) · 💼 [LinkedIn](https://www.linkedin.com/in/shivamtiwariin)
