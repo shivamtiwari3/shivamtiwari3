@@ -39,14 +39,14 @@ Merged upstream:
 
 - 🔎 **[Magika](https://github.com/google/magika/pull/1539)** (Google, 19k★) - CI check that keeps the Python and JS content-type knowledge bases in sync, plus corrected MIME types and group metadata ([#1543](https://github.com/google/magika/pull/1543), [#1545](https://github.com/google/magika/pull/1545))
 - 🦙 **[Ollama](https://github.com/ollama/ollama/pull/14825)** (190k★) - Close the thinking block before tool_use in the Anthropic API
+- 🦜 **[LangChain.js](https://github.com/langchain-ai/langchainjs/pull/10413)** (18k★) - PPTXLoader on the officeparser v6 API
+- ▲ **[Vercel AI SDK](https://github.com/vercel/ai/pull/15212)** (28k★) - PDF and other non-image files reach the OpenAI Responses API as `input_file`. Co-authored with [@aayush-kapoor](https://github.com/aayush-kapoor), from my [#14140](https://github.com/vercel/ai/pull/14140)
 - 🦕 **[Deno](https://github.com/denoland/deno/pull/32621)** (109k★) - Watched paths for `deno test --watch`, plus [reported test locations](https://github.com/denoland/deno/pull/32732)
 - ⚡ **[Ruff](https://github.com/astral-sh/ruff/pull/25035)** (52k★) - Avoid `strict` TC001-003 behaviour when future annotations are on
 - 🎭 **[Backstage](https://github.com/backstage/backstage/pull/33363)** (35k★) - Replace removed tokens in the Table component
-- ▲ **[Vercel AI SDK](https://github.com/vercel/ai/pull/15212)** (28k★) - PDF and other non-image files reach the OpenAI Responses API as `input_file`. Co-authored with [@aayush-kapoor](https://github.com/aayush-kapoor), from my [#14140](https://github.com/vercel/ai/pull/14140)
 - 🌳 **[Biome](https://github.com/biomejs/biome/pull/9515)** (26k★) - Skip unsupported `<script>` types in HTML
 - 🔍 **[Jaeger](https://github.com/jaegertracing/jaeger/pull/8178)** (23k★) - Guard addJitter against zero durations
 - 🤖 **[SWE-agent](https://github.com/SWE-agent/SWE-agent/pull/1366)** (21k★) - Thread-safe patch hook for multi-worker batch runs
-- 🦜 **[LangChain.js](https://github.com/langchain-ai/langchainjs/pull/10413)** (18k★) - PPTXLoader on the officeparser v6 API
 - 🔺 **[Delta Lake](https://github.com/delta-io/delta/pull/6493)** (9k★) - Fix DeletionVectorDescriptor unique IDs
 - 🧠 **[exo](https://github.com/ankitvgupta/exo/pull/27)** - Allowlist instead of blocklist for the Bash PreToolUse hook
 
