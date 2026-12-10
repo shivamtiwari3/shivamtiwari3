@@ -73,12 +73,6 @@ Merged upstream:
 - 📡 **[community-pulse](https://github.com/shivamtiwari3/community-pulse)** - The first Xpand prototype: real OSM amenity gaps across 33 districts. [Live](https://shivamtiwari3.github.io/community-pulse/)
 - 🏥 **[Sanad](https://github.com/shivamtiwari3/Sanad)** - Bed and specialist gaps, 2026–2040 demand forecasts and planning briefs for Dubai. [Live](https://shivamtiwari3.github.io/Sanad/)
 
-In review:
-
-- 🔥 **[Python Fire](https://github.com/google/python-fire/pulls?q=author%3Ashivamtiwari3)** (Google, 28k★) - 4 PRs: short flags swallowed by `**kwargs`, completion for class-grouped commands, logging for diagnostics, custom `__repr__`
-- 🔎 **[Magika](https://github.com/google/magika/pulls?q=author%3Ashivamtiwari3)** (Google) - 2 more PRs: supported Python versions and platforms in the docs, typos CI
-- 🕸️ **[graphify](https://github.com/Graphify-Labs/graphify/pulls?q=author%3Ashivamtiwari3)** (159k★) - 8 PRs across extraction, markdown and language support
-
 ## How I Work
 
 - **Measure the baseline before building.** Lenskart started at 3% conversion, so the launch had a number to beat.
