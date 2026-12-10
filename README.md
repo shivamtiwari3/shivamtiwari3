@@ -1,6 +1,6 @@
 # Shivam Tiwari · I deploy AI where the work happens
 
-📍 Abu Dhabi · Head of Product & AI, The Good Bug · Founder, Apli.ai (acquired) · [Résumé →](https://www.shivamtiwari.si/experience/)
+📍 Abu Dhabi · Head of Product & AI, The Good Bug · Founder, Apli.ai (acquired)
 
 **200K+** users · **65%** of tickets with no human · **3% → 7.5%** conversion · **30%** lower model cost
 
